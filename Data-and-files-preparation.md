@@ -1,0 +1,1 @@
+Four files are necessary for input to BATMAN.
