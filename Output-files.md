@@ -49,4 +49,4 @@ specFitHR_$i_rr_0.txt
 
 theta_sam_$i_rr_0.txt
 
-specFit__i_to_j__.pdf
+specFit_ _i_ to _j_ _.pdf
