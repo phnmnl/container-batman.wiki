@@ -33,20 +33,20 @@ fitting.
 
 parameter) for spectrum i.
 
-metaFit_sam_$i_rr_0.txt
+"metaFit_sam_ _i_ _rr_0.txt"
 
-metaIndFit_sam_$i_rr_0.txt
+"metaIndFit_sam_ _i_ _rr_0.txt"
 
-metaTemp_$i_rr_0.txt
+"metaTemp_ _i_ _rr_0.txt"
 
-metaTempHR_$i_rr_0.txt
+"metaTempHR_ _i_ _rr_0.txt"
 
-NMRdata_mod_$i.txt
+"NMRdata_mod_ _i_.txt"
 
-specFit_$i_rr_0.txt
+"specFit_ _i_ _rr_0.txt"
 
-specFitHR_$i_rr_0.txt
+"specFitHR_ _i_ _rr_0.txt"
 
-theta_sam_$i_rr_0.txt
+"theta_sam_ _i_ _rr_0.txt"
 
-specFit_ _i_ to _j_ _.pdf
+"specFit_ _i_ to _j_ _.pdf"
