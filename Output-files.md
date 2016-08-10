@@ -8,7 +8,7 @@ fitting.
 
 “multi_data.dat” is a copy of input “multi_data_user.csv” with extra information about the position of the listed metabolites, without the title line of “multi_data_user.csv”.
 
-“MultipletsPpmShifts.txt” is an {M x n} table containing the posterior means of multiplets ppm shift for M multiplets as its rows. M is the sum of all multiplets in the fitted metabolites and n is the number of spectra analyzed.
+“MultipletsPpmShifts.txt” is an {_M_ x _n_} table containing the posterior means of multiplets ppm shift for _M_ multiplets as its rows. M is the sum of all multiplets in the fitted metabolites and n is the number of spectra analyzed.
 
 “NMRdata.txt” is a copy of input NMR raw data.
 
@@ -48,3 +48,5 @@ specFit_$i_rr_0.txt
 specFitHR_$i_rr_0.txt
 
 theta_sam_$i_rr_0.txt
+
+specFit__i_to_j__.pdf
