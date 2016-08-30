@@ -2,9 +2,7 @@
 
 “metabolitesList.csv” is a copy of the targeted metabolites from input.
 
-“metabolitesListUsed.txt” is a copy of the targeted metabolite names which have multiplets in/near the ppm region specified in batmanOptions.txt and used in the
-
-fitting.
+“metabolitesListUsed.txt” is a copy of the targeted metabolite names which have multiplets in/near the ppm region specified in batmanOptions.txt and used in the fitting.
 
 “multi_data.dat” is a copy of input “multi_data_user.csv” with extra information about the position of the listed metabolites, without the title line of “multi_data_user.csv”.
 
