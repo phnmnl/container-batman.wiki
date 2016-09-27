@@ -27,24 +27,24 @@
 
 “L_i.txt” is a matrix {t x M} with each column as the template of one targeted metabolite for spectrum i before fitting. t is the number of data points in each spectrum.
 
-“Lambda_sam_i_rr_0.txt” contains s posterior samples of  (a scalar global precision
+“Lambda_sam_i_rr_0.txt” contains s posterior samples of  (a scalar global precision parameter) for spectrum i.
 
-parameter) for spectrum i.
+“metaFit_sam_i_rr_0.txt” contains a matrix {t x s} with s posterior samples of total metabolites fit during MCMC iterations in its columns for spectrum i, and t is the number of data points in each spectrum.
 
-"metaFit_sam_ _i_ _rr_0.txt"
+"metaIndFit_sam_i_rr_0.txt" is a matrix {t x {m x s} } containing s posterior samples of m individual metabolites fit in its columns for spectrum i, t is the number of data points in each spectrum. Every m columns are the m individual  metabolite fit samples for one posterior sample.
 
-"metaIndFit_sam_ _i_ _rr_0.txt"
+"metaTemp_i_rr_0.txt" is a matrix {t x m} containing the posterior means of m fitted metabolite templates in its columns (down sampled) after burn in for spectra i. t is the number of data points in each spectrum.
 
-"metaTemp_ _i_ _rr_0.txt"
+"metaTempHR_i_rr_0.txt" is a matrix {t x m} containing the posterior means of m fitted metabolite templates in its columns (without down sample) after burn in for spectra i. t is the number of data points (without down sample) in each spectrum.
 
-"metaTempHR_ _i_ _rr_0.txt"
+"NMRdata_mod_i_.txt" is a matrix {t x 2} containing the input spectrum i in its original resolution. The first column is ppm value, and the second column is the ith spectrum intensity.
 
-"NMRdata_mod_ _i_.txt"
+"specFit_i_rr_0.txt" is A matrix {t x 5} of BATMAN fit results with five columns as:
+      [ppm;Originalspectrum;Metabolitesf it;Waveletfit;Overallsum] 
+  of spectrum i.
 
-"specFit_ _i_ _rr_0.txt"
+"specFitHR_i_rr_0.txt" is a column vector {t x 1} of metabolite fit result in the original resolution for spectrum i. t is the number of data points (without down sample) in each spectrum.
 
-"specFitHR_ _i_ _rr_0.txt"
+"theta_sam_i_rr_0.txt" is a matrix {t x s} containing s samples of wavelet fit during MCMC iterations in its columns for spectrum i.
 
-"theta_sam_ _i_ _rr_0.txt"
-
-"specFit_ _i_ to _j_ _.pdf"
+"specFit_i_to_j_.pdf" are the series of PDF files containing the plot of results of fitting. 2 fitting plots are in one file.
